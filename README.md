@@ -1,16 +1,16 @@
-<h1 align="center">Hi 👋, I'm Aditya Agrawal</h1>
-<h3 align="center">🎯 A passionate **MERN Stack Developer** from 🇮🇳 India</h3>
+# Hi 👋, I'm Aditya Agrawal
+
+🎯 A passionate **AI/ML Engineer & Data Science Enthusiast** from 🇮🇳 India
+
 ## 🚀 About Me
+- Passionate about building intelligent systems using **Artificial Intelligence, Machine Learning, and Generative AI**.
+- Currently focused on **Data Science, Data Analytics, Machine Learning, and AI Agents**, exploring how AI can solve real-world problems at scale.
+- Skilled in working with data, extracting insights, building predictive models, and creating data-driven solutions.
+- Interested in **MLOps, Cloud AI Services, AI Automation, and Scalable AI Applications**.
+- Continuously exploring emerging AI technologies, open-source AI frameworks, and autonomous agent systems.
+- Reach me at: [adityaagrwal3005@gmail.com](mailto:adityaagrwal3005@gmail.com)
 
-- 🧑‍💻 I’m an active **open-source contributor**, passionate about collaborating on impactful full-stack and DevOps projects.  
-- 💡 Currently exploring advanced **Data Structures and Algorithms** to sharpen my problem-solving skills.  
-- 🐧 Strong with **Linux (WSL/Ubuntu)** and proficient in using **Docker** for containerized application development and deployment.  
-- 🔗 Experienced with **JavaScript, React, Node.js, MongoDB**, and confident with **command-line tools** and automation workflows.  
-- 🌐 Always curious about **cloud-native development** and message protocols like **MQTT**.  
-- 📬 Reach me at: [adityaagrwal3005@gmail.com](mailto:adityaagrwal3005@gmail.com)  
-- ⚡ Fun fact: I enjoy building scalable solutions from the ground up and learning new technologies that challenge my comfort zone.
-
-
+Fun fact: I enjoy transforming data into actionable insights and building AI-powered solutions that create real impact.
 ---
 
 
