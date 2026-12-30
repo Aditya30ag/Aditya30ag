@@ -1,86 +1,55 @@
-<div align="center">
+### Hi there, I'm Aditya! 👋
 
- 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=22&amp;duration=3000&amp;pause=900&amp;color=2F81F7&amp;center=true&amp;vCenter=true&amp;width=560&amp;height=40&amp;lines=AI%2FML+Engineer;Open+Source+Contributor;Building+AI+agents+and+data-driven+apps" alt="AI/ML engineer, open source contributor, building AI agents and data-driven apps">
+<img width="35%" align="right" alt="Animation of a person coding at a desk" src="https://user-images.githubusercontent.com/48678280/88862734-4903af80-d201-11ea-968b-9c939d88a37c.gif" />
 
+I'm an AI/ML engineer and open source contributor. I build AI agents and data-driven apps, and I fix bugs in the tools other developers rely on, from fuzzers and regex engines to license compliance software.
 
-[![Open source PRs merged](https://img.shields.io/github/issues-search?query=author%3Aaditya30ag%20is%3Apr%20is%3Amerged%20-user%3Aaditya30ag&label=open%20source%20PRs%20merged&style=for-the-badge&color=2F81F7)](https://github.com/search?q=author%3Aaditya30ag+is%3Apr+is%3Amerged+-user%3Aaditya30ag&type=pullrequests)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:adityaagrwal3005@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-2F81F7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://aditya30ag.tech/)
+- 💼 MTS Intern at Arcfront
+- 🎓 Bennett University
+- 🔭 Focused on machine learning, data analytics and AI agents
+- 🌱 Exploring MLOps, cloud AI services and AI automation
+- 📫 Let's connect!
 
-</div>
+[![Portfolio](https://img.shields.io/badge/Portfolio-2F81F7?logo=googlechrome&logoColor=white)](https://aditya30ag.tech/)
+[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:adityaagrwal3005@gmail.com)
+[![Open source PRs merged](https://img.shields.io/github/issues-search?query=author%3Aaditya30ag%20is%3Apr%20is%3Amerged%20-user%3Aaditya30ag&label=open%20source%20PRs%20merged&color=2F81F7)](https://github.com/search?q=author%3Aaditya30ag+is%3Apr+is%3Amerged+-user%3Aaditya30ag&type=pullrequests)
 
-## 🚀 About me
- 
-- 🔭 **Focused on:** machine learning, data analytics and AI agents
-- 🌱 **Exploring:** MLOps, cloud AI services and AI automation
-- 🤝 **Contributing to:** FOSSology, CircuitVerse, AOSSIE and other open source projects
- 
-<!-- Fill in 2 or 3 projects, then remove the comment markers:
-## 📌 Featured projects
- 
-| Project | What it does | Built with |
-| --- | --- | --- |
-| [Project name](https://github.com/aditya30ag/REPO) | The problem it solves, plus one result or number | Python, ... |
-| [Project name](https://github.com/aditya30ag/REPO) | The problem it solves, plus one result or number | React, ... |
--->
- 
-## 🌍 Open source contributions
- 
-| Project | About | Stars | My work |
-| --- | --- | --- | --- |
-| [**FOSSology**](https://github.com/fossology/fossology) | Open source license compliance toolkit | ![Stars](https://img.shields.io/github/stars/fossology/fossology?style=flat-square&label=%E2%98%85) | [PRs](https://github.com/fossology/fossology/pulls?q=is%3Apr+author%3Aaditya30ag) · [Issues](https://github.com/fossology/fossology/issues?q=is%3Aissue+author%3Aaditya30ag) |
-| [**Color.js**](https://github.com/color-js/color.js) | Color conversion and manipulation library | ![Stars](https://img.shields.io/github/stars/color-js/color.js?style=flat-square&label=%E2%98%85) | [PRs](https://github.com/color-js/color.js/pulls?q=is%3Apr+author%3Aaditya30ag) · [Issues](https://github.com/color-js/color.js/issues?q=is%3Aissue+author%3Aaditya30ag) |
-| [**Color.js Apps**](https://github.com/color-js/apps) | Web apps for exploring color, built on Color.js | ![Stars](https://img.shields.io/github/stars/color-js/apps?style=flat-square&label=%E2%98%85) | [PRs](https://github.com/color-js/apps/pulls?q=is%3Apr+author%3Aaditya30ag) · [Issues](https://github.com/color-js/apps/issues?q=is%3Aissue+author%3Aaditya30ag) |
-| [**SafeRE**](https://github.com/eaftan/safere) | Linear-time regular expression library for Java | ![Stars](https://img.shields.io/github/stars/eaftan/safere?style=flat-square&label=%E2%98%85) | [PRs](https://github.com/eaftan/safere/pulls?q=is%3Apr+author%3Aaditya30ag) · [Issues](https://github.com/eaftan/safere/issues?q=is%3Aissue+author%3Aaditya30ag) |
-| [**Web Audio Samples**](https://github.com/GoogleChromeLabs/web-audio-samples) | Web Audio API examples from Google Chrome Labs | ![Stars](https://img.shields.io/github/stars/GoogleChromeLabs/web-audio-samples?style=flat-square&label=%E2%98%85) | [PRs](https://github.com/GoogleChromeLabs/web-audio-samples/pulls?q=is%3Apr+author%3Aaditya30ag) · [Issues](https://github.com/GoogleChromeLabs/web-audio-samples/issues?q=is%3Aissue+author%3Aaditya30ag) |
-| [**PictoPy**](https://github.com/AOSSIE-Org/PictoPy) | Desktop photo gallery with AI tagging | ![Stars](https://img.shields.io/github/stars/AOSSIE-Org/PictoPy?style=flat-square&label=%E2%98%85) | [PRs](https://github.com/AOSSIE-Org/PictoPy/pulls?q=is%3Apr+author%3Aaditya30ag) · [Issues](https://github.com/AOSSIE-Org/PictoPy/issues?q=is%3Aissue+author%3Aaditya30ag) |
-| [**InPactAI**](https://github.com/AOSSIE-Org/InPactAI) | AI platform connecting creators and brands | ![Stars](https://img.shields.io/github/stars/AOSSIE-Org/InPactAI?style=flat-square&label=%E2%98%85) | [PRs](https://github.com/AOSSIE-Org/InPactAI/pulls?q=is%3Apr+author%3Aaditya30ag) · [Issues](https://github.com/AOSSIE-Org/InPactAI/issues?q=is%3Aissue+author%3Aaditya30ag) |
-| [**Devr.AI**](https://github.com/AOSSIE-Org/Devr.AI) | AI assistant for developer relations | ![Stars](https://img.shields.io/github/stars/AOSSIE-Org/Devr.AI?style=flat-square&label=%E2%98%85) | [PRs](https://github.com/AOSSIE-Org/Devr.AI/pulls?q=is%3Apr+author%3Aaditya30ag) · [Issues](https://github.com/AOSSIE-Org/Devr.AI/issues?q=is%3Aissue+author%3Aaditya30ag) |
+---
 
-## 🛠 Tech stack
- 
-**Languages**
- 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
- 
-<!-- Keep only the ones you really use, then remove the comment markers:
-**AI, ML and data**
- 
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
--->
- 
-**Frontend and mobile**
- 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
- 
-**Backend and databases**
- 
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=flat-square)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
- 
-**Tools**
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
- 
-## 🏅 Badges
- 
-[![Aditya's Holopin badges](https://holopin.me/aditya30ag)](https://holopin.me/aditya30ag)
- 
+## Open source contributions
+
+### Security & Fuzzing
+- **[FOSSology](https://github.com/fossology/fossology/pulls?q=is%3Apr+is%3Amerged+author%3Aaditya30ag)** — License compliance toolkit. Fixed an [SQL injection](https://github.com/fossology/fossology/pull/3787), a [reflected XSS](https://github.com/fossology/fossology/pull/3795) and a [missing admin check](https://github.com/fossology/fossology/pull/3820) in the API.
+- **[AFL++](https://github.com/AFLplusplus/AFLplusplus/pulls?q=is%3Apr+is%3Amerged+author%3Aaditya30ag)** — Coverage-guided fuzzer. Fixed [stale shared-memory state in the trim guard](https://github.com/AFLplusplus/AFLplusplus/pull/2984) and [IJON coverage tracking](https://github.com/AFLplusplus/AFLplusplus/pull/2986).
+- **[LibAFL](https://github.com/AFLplusplus/LibAFL/pulls?q=is%3Apr+is%3Amerged+author%3Aaditya30ag)** — Fuzzing library in Rust. Fixed [TCP message panics and oversized allocations](https://github.com/AFLplusplus/LibAFL/pull/3889) and a [scheduler panic](https://github.com/AFLplusplus/LibAFL/pull/4027).
+- **[activist](https://github.com/activist-org/activist/pulls?q=is%3Apr+is%3Amerged+author%3Aaditya30ag)** — Open source activism platform. Fixed a [timing attack in password reset](https://github.com/activist-org/activist/pull/1864).
+
+### Libraries & Developer Tools
+- **[SafeRE](https://github.com/safere/safere/pulls?q=is%3Apr+is%3Amerged+author%3Aaditya30ag)** — Linear-time regex library for Java. Added [per-pattern flags in `PatternSet`](https://github.com/safere/safere/pull/1339) and fixed several matching and replacement bugs.
+- **[Color.js](https://github.com/color-js/color.js/pulls?q=is%3Apr+is%3Amerged+author%3Aaditya30ag)** — Color conversion library. Improved [Linear REC.2100 HDR support](https://github.com/color-js/color.js/pull/770), and added [shareable color picker links](https://github.com/color-js/apps/pull/53) to its companion apps.
+- **[Chrome for Testing](https://github.com/GoogleChromeLabs/chrome-for-testing/pulls?q=is%3Apr+is%3Amerged+author%3Aaditya30ag)** — Chrome builds for browser automation. Made download checks [run in parallel](https://github.com/GoogleChromeLabs/chrome-for-testing/pull/217).
+
+### AI Applications
+- **[PictoPy](https://github.com/AOSSIE-Org/PictoPy/pulls?q=is%3Apr+is%3Amerged+author%3Aaditya30ag)** — Desktop photo gallery with local AI tagging. Fixed database connection leaks and Tauri v2 compatibility.
+- **[Devr.AI](https://github.com/AOSSIE-Org/Devr.AI/pulls?q=is%3Apr+is%3Amerged+author%3Aaditya30ag)** — AI assistant for developer relations. Worked on frontend fixes and documentation.
+
+---
+
+## Featured projects
+
+### AI & Machine Learning
+- **[CivicPulse](https://github.com/Aditya30ag/CivicPulse)** — Civic issue reporting where AI agents classify photos, score severity and merge duplicate reports. Built with React, FastAPI, Gemini and Firebase. [Live demo](https://civicpulse-gtgf.onrender.com)
+- **[Agro-Safal](https://github.com/Aditya30ag/Agro-Safal)** — Farming app that detects plant diseases from photos and suggests treatments. Built with React, Express, FastAPI and Hugging Face Transformers. [Live demo](https://agro-safal.vercel.app)
+- **[yuvi-3d-ai](https://github.com/Aditya30ag/yuvi-3d-ai)** — Web workspace for turning images into 3D models, built with Next.js and TypeScript. [Live demo](https://yuvi-3d-ai.vercel.app)
+
+### Developer Tools & Systems
+- **[GitRelevance](https://github.com/Aditya30ag/gitrelevance)** — Python tool that uses Git history to tell whether old GitHub issues are still relevant. [On PyPI](https://pypi.org/project/gitrelevance/)
+- **[llvm-memory-counter](https://github.com/Aditya30ag/llvm-memory-counter)** — LLVM pass in C++ that counts the `load` and `store` instructions in every function.
+
+### Web Applications
+- **[bill_creation](https://github.com/Aditya30ag/bill_creation)** — Billing app with product search, stock tracking and printable invoices, built with Next.js. [Live demo](https://bill-creation-rust.vercel.app)
+- **[EduAid live quiz](https://github.com/Aditya30ag/EduAid-poc)** — Proof of concept for real-time group quizzes with join codes and live leaderboards.
+- **[GreedyBear dashboard](https://github.com/Aditya30ag/GreedyBear-Dashboard-Modularization-PoC)** — Proof of concept for a threat intelligence dashboard assembled from configurable widgets.
+
+---
+⭐ Explore all projects at [github.com/Aditya30ag?tab=repositories](https://github.com/Aditya30ag?tab=repositories)
